@@ -80,6 +80,8 @@ sessionStorage.clear();
 
 # IndexedDB: The Browser's Native NoSQL Database
 
+(first  use in real project @Omnishift ) .
+
 While `localStorage` is great for small strings, **IndexedDB** is the heavyweight champion for client-side storage. It is a full-featured, transactional NoSQL database built directly into the browser.
 
 ---
